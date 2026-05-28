@@ -8,6 +8,7 @@ class EventController
     private $db_user = 'root';
     private $db_pass = '';
     private $db_name = 'mp0487_knockoutzone';
+    
 
     public function __construct()
     {
